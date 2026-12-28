@@ -1,0 +1,8 @@
+export const projects=[
+{id:'archive',title:'Archive in Motion',category:'Editorial',asset:'assets/archive.webp',year:'2026',brief:'A fictional archive identity exploring the space between a document and an object.',stages:['Define a quiet, editorial system for a collection that grows over time.','Build a high-contrast cobalt and ivory vocabulary using folded paper and circular apertures.','Deliver a cohesive print and digital concept with adaptable repeated geometry.']},
+{id:'terracotta',title:'Terracotta Assembly',category:'Identity',asset:'assets/terracotta.webp',year:'2026',brief:'A fictional exhibition brand built around sculptural color, form and rhythm.',stages:['Find a visual language that works at poster scale and in a small printed guide.','Use warm brick tones, cream stock and bold cut shapes to communicate movement.','Deliver an adaptable identity concept for a series of exhibition communications.']},
+{id:'waymark',title:'Quiet Waymark',category:'Environment',asset:'assets/waymark.webp',year:'2026',brief:'A fictional spatial identity for an architectural wayfinding system.',stages:['Observe how visitors recognize landmarks and make navigation decisions.','Explore simple materials, sage and graphite contrast and layered shadow.','Deliver a visual concept that can extend across signs, maps and digital touchpoints.']}
+];
+export const selectProjects=(filter,items=projects)=>filter==='all'?[...items]:items.filter(p=>p.category===filter);
+export const stepProject=(items,id,offset)=>{let i=items.findIndex(p=>p.id===id);return items.length?items[(Math.max(i,0)+offset+items.length)%items.length]:null};
+export const nextStage=(current,requested)=>current===requested?-1:requested;
