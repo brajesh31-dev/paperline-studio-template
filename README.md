@@ -2,6 +2,10 @@
 
 A premium, original creative-studio portfolio template by Brajesh Kumar. Three fictional case studies, separately authored WebP visual concepts, an interactive project filter, accessible native case-study dialogs, three process stages, two visual themes and a copy-ready inquiry starter. Dependency-free HTML/CSS/JavaScript.
 
+## Live preview
+
+[Paperline Studio live](https://brajesh31-dev.github.io/paperline-studio-template/) · [Verification](docs/TESTING.md)
+
 ## Run
 
 Serve this folder with `python -m http.server 8000`, and open the local URL. Tests: `node tests/model.test.mjs` and `node --check app.mjs`. No npm required.
